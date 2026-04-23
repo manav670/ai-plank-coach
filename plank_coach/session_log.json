@@ -1,0 +1,28 @@
+[
+  {
+    "date": "2026-04-23T14:32:23",
+    "duration_seconds": 191.1,
+    "sensitivity": "low",
+    "total_corrections": 1185,
+    "corrections_by_type": {
+      "hip_low": 351,
+      "head_down": 200,
+      "hip_high": 538,
+      "head_up": 96
+    },
+    "compliments": 1
+  },
+  {
+    "date": "2026-04-23T14:49:15",
+    "duration_seconds": 49.6,
+    "sensitivity": "medium",
+    "total_corrections": 92,
+    "corrections_by_type": {
+      "hip_high": 22,
+      "head_up": 1,
+      "hip_low": 39,
+      "head_down": 30
+    },
+    "compliments": 0
+  }
+]
